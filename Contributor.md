@@ -20,25 +20,25 @@ It is very helpful, but not required, that you also install SQL Server Managemen
 While in development mode, it is fine to rely on the default Windows authentication mode, but in production, the application uses SQL authentication which is NOT turned on by the default installation. It is suggested that, at least for future development work, the SQL Server allow SQL authentication also.
 
 1. Open **SQL Server Management Studio**
-2. Right-click the top node in the Object Explorer and select Properties
-3. In Server Properties, select Security
-4. In Server Authentication, select SQL Server and Windows Authentication Mode
+2. Right-click the top node in the **Object Explorer** and select **Properties**
+3. In Server Properties, select **Security**
+4. In Server Authentication, select **SQL Server and Windows Authentication Mode**
 5. Click OK
 6. Click OK to message about changes not taking effect until SQL Server is restarted
 7. Win+R to open run dialog
-8. Type services.msc and enter (services display)
-9. Scroll down to SQL Server (SQLEXPRESS)
-10. Right-click and click Restart
-11. Close services
+8. Type `services.msc` and enter (services display)
+9. Scroll down to **SQL Server (SQLEXPRESS)**
+10. Right-click and click **Restart**
+11. Close **services**
 12. Restart SSMS and login
-13. In Object Explorer, expand Security
-14. Right-click on Logins and select New Logins
+13. In Object Explorer, expand **Security**
+14. Right-click on **Logins** and select **New Logins**
 15. In Login name type `ams`
-16. Click on SQL Server authentication
-17. In Password and Confirm Password type `ams`
-18. Uncheck Enforce Password Policy
-19. Click Server Roles (select a page)
-20. Check sysadmin
+16. Click on **SQL Server authentication**
+17. In **Password** and **Confirm Password** type `ams`
+18. Uncheck **Enforce Password Policy**
+19. Click **Server Roles** (select a page)
+20. Check **sysadmin**
 21. Click Ok
 
 ### Node.js
