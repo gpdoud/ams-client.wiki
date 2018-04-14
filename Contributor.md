@@ -19,7 +19,7 @@ It is very helpful, but not required, that you also install SQL Server Managemen
 
 While in development mode, it is fine to rely on the default Windows authentication mode, but in production, the application uses SQL authentication which is NOT turned on by the default installation. It is suggested that, at least for future development work, the SQL Server allow SQL authentication also.
 
-1. Open *SQL Server Management Studio*
+1. Open **SQL Server Management Studio**
 2. Right-click the top node in the Object Explorer and select Properties
 3. In Server Properties, select Security
 4. In Server Authentication, select SQL Server and Windows Authentication Mode
