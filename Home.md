@@ -12,3 +12,10 @@ _Priority toward contributing to this project will always be given to boot camp 
 
 For others wanting to contribute to the project, you must be proficient and HTML, CSS, BOOTSTRAP, JavaScript, TypeScript, and Angular 4/5. In addition, you must be familiar with asynchronous calls via Angular services using Observables (Promises may do) to interact via JSON.
 
+## Contact
+
+Greg Doud
+Boot camp instructor
+MAX Technical Training
+
+
