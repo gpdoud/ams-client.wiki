@@ -14,8 +14,8 @@ For others wanting to contribute to the project, you must be proficient and HTML
 
 ## Contact
 
-Greg Doud
-Boot camp instructor
-MAX Technical Training
+`Greg Doud`
+`Boot camp instructor`
+`MAX Technical Training`
 
 
