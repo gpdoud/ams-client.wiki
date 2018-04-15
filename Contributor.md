@@ -74,6 +74,11 @@ While you can work on the front-end using Visual Studio, it is recommended to us
 [Sublime Text 3 Download](https://www.sublimetext.com/3)
 [Visual Studio Code Download](https://code.visualstudio.com/Download)
 
+For any editor, hopefully there are plug-ins available. You should install those related to:
+
+* Angular (not AngularJS)
+* Typescript
+
 ## Pulling the repos from GitHub
 
 The first step is to clone the two repos from GitHub to your workstation
