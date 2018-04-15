@@ -4,3 +4,4 @@
 [Development Process](https://github.com/gpdoud/ams-client/wiki/Development-process)  
 [Building the project](https://github.com/gpdoud/ams-client/wiki/Building-the-Project)  
 [Repository Branches](https://github.com/gpdoud/ams-client/wiki/Repository-Branches)  
+[Contributors](https://github.com/gpdoud/ams-client/wiki/List-of-Contributors)  
