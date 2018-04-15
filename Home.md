@@ -4,7 +4,7 @@ The Asset Managment System is a web application that allows an organization to m
 
 You can read more on the background [here](https://github.com/gpdoud/ams-client/wiki/Background).
 
-The entire AMS is in two repositories. This repository (https://github.com/gpdoud/ams-client) is for the front-end code done in Angular and Typescript. The back-end code is in the ams-server repository (https://github.com/gpdoud/ams-server) and uses C#, EntityFramework, MVC, WebAPI, and SQL SERVER.
+The entire AMS is in two repositories. This repository [ams-client](https://github.com/gpdoud/ams-client) is for the front-end code done in Angular and Typescript. The back-end code is in the ams-server repository [ams-server](https://github.com/gpdoud/ams-server) and uses C#, EntityFramework, MVC, WebAPI, and SQL SERVER.
 
 ## Contributing
 
