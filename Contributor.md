@@ -42,7 +42,19 @@ While in development mode, it is fine to rely on the default Windows authenticat
 21. Click Ok
 
 ### Node.js
+
+Node is required to develop with Angular. Generally, you should have the long-term support (LTS) version of node.
+
+[Node](https://nodejs.org/dist/v8.11.1/node-v8.11.1-x64.msi)
+
 ### Typescript
+
+Typescript is the language used to develop Angular the product and the language used to develop with Angular. It is not absolutely required to download Typescript separately for the project at this time, but it is likely that we'll want to upgrade the version of Typescript used in the application.
+
+*Note: contributors should not upgrade components like Typescript without specific tasks specifying to do so.*
+
+`npm install typescript -g`
+
 ### Angular
 ### Visual Studio
 
