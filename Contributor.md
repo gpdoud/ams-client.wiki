@@ -56,7 +56,20 @@ Typescript is the language used to develop Angular the product and the language 
 `npm install typescript -g`
 
 ### Angular
+
+Contributors should install the current version of Angular even though the project was built with an older version of Angular. We want the ability to upgrade the components at any time. Installing Angular requires the Node is installed.
+
+`npm install @angular/cli -g`
+
 ### Visual Studio
+
+Visual Studio 2017 is required for the back-end development and for testing and problem diagnosis. The community edition is just fine for this project.
+
+[Visual Studio 2017 Community Edition Download](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15#)
+
+### Programmer Editors
+
+While you can work on the front-end using Visual Studio, it is recommended to use a lighter weight programmer's editor for the task. The two recommended are Sublime Text 3 and Visual Studio Code. Both of these editors provide excellent productivity and have plug-ins that provide syntax highlighting and colorizing.
 
 ## Pulling the repos from GitHub
 
