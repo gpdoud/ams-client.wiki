@@ -71,6 +71,9 @@ Visual Studio 2017 is required for the back-end development and for testing and 
 
 While you can work on the front-end using Visual Studio, it is recommended to use a lighter weight programmer's editor for the task. The two recommended are Sublime Text 3 and Visual Studio Code. Both of these editors provide excellent productivity and have plug-ins that provide syntax highlighting and colorizing.
 
+[Sublime Text 3 Download](https://www.sublimetext.com/3)
+[Visual Studio Code Download](https://code.visualstudio.com/Download)
+
 ## Pulling the repos from GitHub
 
 The first step is to clone the two repos from GitHub to your workstation
