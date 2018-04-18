@@ -12,3 +12,5 @@
 * Jennifer Wesselman
 * Steven Bruce
 * Mike Baugus
+* Chris Brown
+* Bob Evans
