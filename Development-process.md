@@ -16,7 +16,7 @@ ams-server: `https://github.com/gpdoud/ams-server.git`
 5. cd into `ams-client`
 6. type `npm install`
 
-Now you have the source code ready to run.
+Now you have the source code ready to run. *It is very important that you run the application right after cloning it.* Otherwise, you may not be able to determine wether it doesn't run because of your change or there was something wrong with the cloning.
 
 ## Making a change
 
@@ -42,9 +42,11 @@ Do not rush. We would rather take longer and deliver good quality work than to r
 
 As we progress through this project, we'll likely being including automated testing in the process.
 
-4. Push your changes to the same development branch on GitHub
+**Do not merge your changed back into the dev1 branch at this time.**
 
-When you're ready, you push your committed work to branch of the same name in GitHub. It is easy to do:
+4. Push your changes to a branch in GitHub
+
+When you're ready, you push your committed work up to GitHub to a branch with the same name as your development branch. It is easy to do:
 
 ```git push origin [branchname]```
 
@@ -55,3 +57,23 @@ This stores your code in a branch on GitHub safe and sound.
 This is usually the step many have not done before especially if you've never worked on a team project using GitHub.
 
 A **pull request** is created on GitHub and it is a request to merge a branch into another branch. When you create it, you specify your development branch be merged back into where your originally branched from. So if you branched from **dev1**, you would merge your branch back into **dev1**. The **Pull Request** includes notes from you about your changes and should include any special instructions. 
+
+The pull request will be reviewed by one other person on the team. When everything is good, it will be merged into the dev1 branch. If there is something wrong or there are questions about your work, it will be entered into the pull request your created. You can answer the question and, if needed, make any associated changes to your code.
+
+6. Pull changes from dev1 to your local repo
+
+Once your changes are in dev1, you should **pull** those down to your local dev1 branch.
+
+```git pull origin dev1```
+
+This brings down all your changes and any other changes to dev1 that you may not have.
+
+7. Remove your local development branch
+
+The changes in your development branch are no longer needed since they are in the dev1 branch. Remove the branch.
+
+```git branch -d [branchname]```
+
+Assuming there are no uncommited changes, this deletes your branch. If there are uncommited changes that you know are not important, you can force the branch to be deleted anyway with this command.
+
+```git branch -D [branchname]```
