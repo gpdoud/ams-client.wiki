@@ -2,6 +2,8 @@
 
 The design of AMS follows a standard that makes it easy for users to adapt to any new assets added to the system.
 
+All the database functions of a component are done through a service. The service provides getting a list of all the data, getting a single data item by primary key, creating a new data item, changing an existing data item, and removing an existing data item.
+
 ## Listing data (list component)
 
 The listing component is activated by a menu selection. It is the primary navigation to all the other operations on a data item. It must contain a link near the top that navigates to the create component.
