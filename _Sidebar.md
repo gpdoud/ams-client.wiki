@@ -5,4 +5,5 @@
 [Building the project](https://github.com/gpdoud/ams-client/wiki/Building-the-Project)  
 [Repository Branches](https://github.com/gpdoud/ams-client/wiki/Repository-Branches)  
 [Contributors](https://github.com/gpdoud/ams-client/wiki/List-of-Contributors)  
-[**AMS Design and Architecture**](https://github.com/gpdoud/ams-client/wiki/Ams-design-architecture)  
+[**AMS: Architecture**](https://github.com/gpdoud/ams-client/wiki/Ams-design-architecture)  
+[**AMS: Design**](https://github.com/gpdoud/ams-client/wiki/Ams-design)  
