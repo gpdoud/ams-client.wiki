@@ -1,6 +1,6 @@
-# AMS Design & Architecture
+# AMS Architecture
 
-This page details the architecture of the AMS application along with the design of the application components.
+This page details the architecture of the AMS application.
 
 ## Architecture
 
